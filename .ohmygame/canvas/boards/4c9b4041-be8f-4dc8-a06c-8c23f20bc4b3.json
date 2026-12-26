@@ -1,0 +1,82 @@
+{
+  "id": "4c9b4041-be8f-4dc8-a06c-8c23f20bc4b3",
+  "version": 2,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "91d43fd2-6953-44a9-a35a-af5bef1cff2f",
+      "type": "image",
+      "position": {
+        "x": 96,
+        "y": 96
+      },
+      "title": "热血球场 · 三项运动主视觉",
+      "data": {
+        "prompt": "Create a premium Japanese sports manga arcade game key visual triptych asset. Full bleed LANDSCAPE 16:9 sprite sheet made of EXACTLY THREE EQUAL WIDTH separate VERTICAL panel illustrations side by side, each rectangular, perfectly straight vertical boundaries at 33.33% and 66.67% width. No gutters, no border, no words, NO TEXT, no letters, no numbers, no logos. The three panels will be cut apart into separate selection posters. Gorgeous dynamic cropped action compositions of three different original young adult East Asian star athletes. Bold confident hand inked dark navy contours, expressive determined eyes and lively faces, strong back rim light, high-end contemporary cel shaded anime, bright graphic screen printed colors, crisp clean, foreshortening, energetic speed streaks, halftone dots, white ink swooshes and paint flecks. Unlike a photograph. Each character large and centered within their own panel, same head size in all three, heads fully visible with some space above the hair, faces around 30% down, slightly turned three quarter view looking toward viewer; the important sports equipment and face must occupy the upper 70% of EACH poster, since bottom 25% of each illustration will be covered by the game's title. Never cross the panel boundaries.\nLEFT THIRD: fiery tangerine orange, gold yellow and vermilion speed burst background. Cool basketball ace man with windblown spiky black hair, red headband and red sleeveless basketball top with white black trim, expression of fierce joy, driving toward us dribbling a LARGE clearly visible orange basketball with black seams, ball fully framed in near foreground lower LEFT of his chest centered at 55% height. \nMIDDLE THIRD: vivid cyan azure and cobalt blue speed burst background. Handsome male soccer striker with tousled chestnut brown hair in a flowing short sleeved royal blue and white football kit, dynamic twisting acrobatic powerful volley kick, foreshortened, one large classic black and white pentagon soccer ball dramatically flying in the foreground centered at 57% height, face fully visible above. \nRIGHT THIRD: vibrant violet, lilac and magenta purple speed burst background. Fierce smiling female badminton champion, dark navy high flying ponytail with purple tie, white and purple sporty jersey, mid-swing gripping one elegant oval badminton racket with clearly visible thin strings up beside her head, a distinct large white FEATHER shuttlecock with cork nose in motion in front at 55% height. \nThe result looks like three matching beautiful tournament anime posters by one professional artist. No decorative frames, no typography anywhere.",
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "16:9"
+        },
+        "images": [],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "assetId": "231b4065-b124-40a0-9cc0-9a9101390a7e"
+      }
+    },
+    {
+      "id": "61271d30-dde2-404a-a3b9-d0964c4c1a32",
+      "type": "image",
+      "position": {
+        "x": 96,
+        "y": 464
+      },
+      "title": "热血球场 · 晴空体育场",
+      "data": {
+        "prompt": "Paint one extremely inviting, polished full-bleed background plate for a bright Japanese anime sports game, wide 16:9 landscape. Dynamic sunny summer sports stadium, symmetrical centered composition, straight horizontal horizon, low camera from the middle of the turf looking slightly upward. Crisp cel shaded graphic shapes, high-end anime background art, vibrant cobalt blue blending to fresh cyan summer sky fills the upper 68% with gorgeous soft towering white cumulus clouds catching warm sunlight along left and right sides. The center and top center is mostly open clear brilliant azure sky. Subtle sun rays from upper left. Exactly one big bank of stadium floodlights angled into scene on a tall steel truss tower on the extreme LEFT at x=8%, matching bank on far RIGHT at x=92%, rising up to 32% from top, both clearly inset from edge. Wide curved blue stadium grandstand with tiny multicoloured confetti-like spectator dots and navy blue and white shaded roofs framing left and right sides at 60-85% of frame, small colorful triangular pennants fluttering. Straight-on view of far seats, further away in the middle. Distant modern skyline and summer trees behind the far stand. Bottom 14% is vibrant sunlit green striped soccer turf with white field lines in perspective. NO players, no foreground objects, no soccer goal, no nets, no balls, no basketball hoops, no scoreboards, no letters or numbers or writing or typography or logos or HUD. This is a single clean background illustration. Airy, bright, rich saturated summery blues, beautiful cloud shapes, well-defined cool shadows. No frames or panels.",
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "16:9"
+        },
+        "images": [],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "assetId": "d375211d-b1ff-4bba-b1ac-696231be7ce4"
+      }
+    },
+    {
+      "id": "304fad88-a16f-4857-b972-7a49524e9e93",
+      "type": "image",
+      "position": {
+        "x": 576,
+        "y": 96
+      },
+      "title": "点球大战 · 门将动作",
+      "data": {
+        "prompt": "A precise sprite atlas for our new soccer game. Use the reference ONLY for the crisp, dynamic Japanese anime sports art style. Do not include anything from the reference, draw a new original soccer GOALKEEPER. Flat solid pure uniform CHROMA GREEN #00FF00 background absolutely everywhere surrounding the two sprites, for a color key cutout. NO scenery, shadows, words, dividers, effects or ball.\nDraw the SAME full-body adult athletic male goalkeeper in TWO poses on the plain green sheet. Front view, short dark midnight blue spiky hair, determined face, sunflower yellow long sleeve athletic goalkeeper jersey with navy accents and a black 1 on front, navy blue shorts, white padded goalkeeper gloves, yellow socks, dark cleats. No green anywhere on his body. Cel-shaded crisp graphic ink contours. \nThe image is landscape 3:2 with an invisible vertical dividing line at x=40% of the canvas width. On LEFT 40% of the sheet: single FULL BODY front view of goalkeeper in standing ready pose facing camera crouched slightly, legs apart and both gloved hands held slightly outward at waist height ready to catch a ball. Fit the entire player fully inside the LEFT 40%, centered at x=20%. \nOn RIGHT 60% of the sheet: the same goalkeeper seen from front posed DIVING HORIZONTALLY TO THE RIGHT, face leading on right, arms stretched along his head reaching FAR RIGHT, both gloved hands almost together ready to save a high corner shot, feet trailing to left, body diagonal almost horizontal fully airborne. Entire diving body including his feet MUST STAY inside the right 60% panel. No overlap between the two poses! Leave a generous uninterrupted GREEN GAP between the two figures for cutting them out. Include every foot, hand, and hair, no crops at edges. Just TWO separate sprites on a flat solid bright green #00ff00 background.",
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "3:2"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "91d43fd2-6953-44a9-a35a-af5bef1cff2f"
+          }
+        ],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "assetId": "8f892e57-55b1-4247-a00c-81fd8fbf7afc"
+      }
+    }
+  ],
+  "edges": []
+}

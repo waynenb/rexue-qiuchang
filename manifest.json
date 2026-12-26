@@ -1,0 +1,16 @@
+{
+  "multiplayer": {
+    "enabled": true,
+    "mode": "realtime",
+    "gameId": "local-ae7fa7f67808e7a7",
+    "deploymentId": "local-owner-40ms-2p-v1",
+    "protocolVersion": 1,
+    "serverUrl": "http://127.0.0.1:43139",
+    "authPolicy": "anonymous",
+    "roomPolicy": "invite-or-public",
+    "maxClients": 2,
+    "reconnectSeconds": 120,
+    "adapterId": "owner",
+    "tickMs": 40
+  }
+}

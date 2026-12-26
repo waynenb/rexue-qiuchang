@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1398ff">
+  <title>热血球场</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./court.css">
+</head>
+<body>
+  <main id="game">
+    <div class="sky"></div>
+    <section id="lobby" aria-label="选择运动">
+      <div id="sprinkles"></div>
+      <div class="topbar">
+        <div class="tools">
+          <button class="badge" id="records" aria-label="我的战绩"><i data-icon="star"></i><b id="collected">0</b><span>胜</span></button>
+          <button id="gamepad" class="circle padOpener" aria-label="手柄操作" title="手柄操作" aria-haspopup="dialog"><i data-icon="controller"></i><span>手柄</span></button>
+        </div>
+        <div class="tools">
+          <button id="keyboard" class="circle keyOpener" aria-label="键盘设置" title="键盘设置" aria-haspopup="dialog"><i data-icon="keyboard"></i><span>改键</span></button>
+          <button class="circle sound" aria-label="声音"></button>
+          <button class="circle" id="help" aria-label="玩法说明"><i data-icon="help"></i></button>
+        </div>
+      </div>
+      <div class="lobby-body">
+        <h1 aria-label="热血球场">
+          <svg viewBox="0 0 680 166" aria-hidden="true" id="logo">
+            <defs>
+              <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff997"/><stop offset=".42" stop-color="#ffdf27"/><stop offset="1" stop-color="#ff9211"/></linearGradient>
+              <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop stop-color="white"/><stop offset=".56" stop-color="white"/><stop offset="1" stop-color="#bceeff"/></linearGradient>
+              <path id="wing" d="M140 45 5 42 36 70 102 76 35 80 62 102 125 106 65 110 89 129 144 128Z"/>
+              <g id="title" style="font:1000 116px 'Microsoft YaHei','PingFang SC',sans-serif"><text x="90" y="122" fill="url(#ice)" textLength="224" lengthAdjust="spacingAndGlyphs">热血</text><text x="360" y="122" fill="url(#gold)" textLength="224" lengthAdjust="spacingAndGlyphs">球场</text></g>
+              <g id="emblem" stroke-linejoin="round"><use href="#wing"/><use href="#wing" transform="translate(680 0) scale(-1 1)"/></g>
+            </defs>
+            <g transform="rotate(-3 340 83)" stroke-linejoin="round">
+              <use href="#emblem" stroke="white" stroke-width="9" fill="#0d2259"/>
+              <use href="#emblem" fill="#1052af" stroke="#0c2155" stroke-width="4"/>
+              <g transform="translate(18,0) skewX(-12)">
+                <use href="#title" stroke="white" stroke-width="25" y="5"/>
+                <use href="#title" stroke="#0a1947" stroke-width="18" y="9"/>
+                <use href="#title" stroke="#0a1947" stroke-width="17"/>
+                <use href="#title" stroke="#0a1947" stroke-width="1"/>
+              </g>
+              <path d="M342 11 306 86 329 83 309 154 375 66 350 68 381 8Z" stroke="white" stroke-width="9" fill="#ffc31b"/>
+              <path d="M342 11 306 86 329 83 309 154 375 66 350 68 381 8Z" stroke="#0a1947" stroke-width="6" fill="url(#gold)"/>
+            </g>
+          </svg>
+        </h1>
+        <div id="posters"></div>
+        <div id="modes" aria-label="对战模式">
+          <button id="solo" aria-pressed="true">单人对电脑</button>
+          <button id="duo" aria-pressed="false">双人分屏</button>
+          <button id="local2v2" aria-haspopup="dialog"><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M1 4h13v16H1z" fill="#ff493a"/><path d="M18 4h13v16H18z" fill="#2386ff"/><path d="M17 0L9 14h6l-2 10 10-15h-7l4-9z" fill="white"/></svg>本地 2v2</button>
+          <button id="online" aria-label="联机 2v2"><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M1 7Q16 -5 31 7L28 11Q16 1 4 11ZM6 13Q16 4 26 13L23 17Q16 10 9 17Z"/><circle cx="16" cy="20" r="3.5"/></svg>联机 2v2</button>
+        </div>
+      </div>
+    </section>
+    <section id="match" hidden>
+      <div id="arena"></div>
+      <div class="topbar">
+        <button class="circle" id="exit" aria-label="返回主页"><i data-icon="back"></i></button>
+        <div id="scoreboard"></div>
+        <button class="circle" id="pause" aria-label="暂停"><i data-icon="pause"></i></button>
+      </div>
+      <div id="panes"></div>
+      <div id="sync" role="status" hidden></div>
+      <div id="feedback"></div>
+    </section>
+    <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+    <dialog id="padSetup" aria-labelledby="padTitle">
+      <h2 id="padTitle">手柄操作</h2>
+      <div id="padStatus" role="status"></div>
+      <div class="padGuide">
+        <b>左摇杆 / 十字键</b><span>移动 · 选择菜单</span>
+        <b><i>A</i> / ×</b><span>投篮 / 射门 / 挥拍 · 确认</span>
+        <b><i>B</i> / ○</b><span>冲刺 / 扑救 / 跳杀 · 返回</span>
+        <b><i>X</i> / □</b><span>传球 / 要球</span>
+        <b><i>Y</i> / △</b><span>仅一只手柄时切换 1P / 2P</span>
+        <b>Start / Options</b><span>暂停 · 继续</span>
+      </div>
+      <p class="lineup">单人双控时，一只手柄就能控制两人。<br>7 号用左摇杆和上面的动作键。<br>11 号用右摇杆移动，LT 击球、RT 特殊动作、RB 传球。</p>
+      <div class="actions">
+        <button class="action minor" id="switchPad">切换玩家</button>
+        <button class="action minor" id="togglePads" hidden>只用键盘</button>
+        <button class="action" id="closePad">知道了</button>
+      </div>
+    </dialog>
+    <dialog id="keySetup" aria-labelledby="keyTitle">
+      <h2 id="keyTitle">键盘设置</h2>
+      <div id="keyList">
+        <b>操作</b><b class="keyPlayer">1P</b><b class="keyPlayer">2P</b>
+      </div>
+      <div id="pauseKeys"><span>暂停</span><span>Esc 或</span></div>
+      <div class="keyMessage">
+        <p id="keyStatus" role="status"></p>
+        <button id="swapKey" hidden>交换按键</button>
+      </div>
+      <div class="actions">
+        <button class="action minor" id="resetKeys">恢复默认</button>
+        <button class="action minor" id="cancelKeys">取消</button>
+        <button class="action" id="saveKeys">保存设置</button>
+      </div>
+    </dialog>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
