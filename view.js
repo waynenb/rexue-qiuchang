@@ -7,7 +7,7 @@ export class Arena{
   this.el=el;
   this.renderer=new T.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});
   this.renderer.setClearColor(0x79d6ff);el.append(this.renderer.domElement);
-  this.sky=new T.TextureLoader().load('assets/stadium.png');
+  this.sky=new T.TextureLoader().load(new URL('./assets/stadium.png',import.meta.url).href);
   this.sky.colorSpace=T.SRGBColorSpace;
   this.cam=[0,1].map(()=>new T.PerspectiveCamera(54,1,.07,110));
   this.size()

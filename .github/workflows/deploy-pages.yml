@@ -1,0 +1,62 @@
+# Deploy the static game to GitHub Pages.
+# Official Actions: https://github.com/actions/starter-workflows/blob/main/pages/static.yml
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Assemble site
+        run: |
+          set -euo pipefail
+          rm -rf _site
+          mkdir -p _site
+          # Runtime files only. .ohmygame is editor media and is not loaded by the game.
+          cp index.html style.css court.css manifest.json .nojekyll \
+            game.js match.js team-ai.js team-room.js view.js scene.js keyboard.js gamepads.js \
+            _site/
+          cp -R vendor assets ohmygame _site/
+          # Confirm internals were not copied.
+          test ! -e _site/.git
+          test ! -e _site/.github
+          test ! -e _site/.ohmygame
+          test -f _site/.nojekyll
+          test -f _site/index.html
+          test -f _site/manifest.json
+          test -f _site/vendor/three.module.min.js
+          test -f _site/assets/stadium.png
+          test -f _site/ohmygame/client.js
+          test -f _site/ohmygame/multiplayer.js
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+          include-hidden-files: true
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -15,8 +15,8 @@ button:focus-visible{outline:4px solid var(--sun)}
 button:active{transform:scale(.93)!important}
 i{display:inline-flex;align-items:center;justify-content:center}
 i svg{height:100%;width:100%;overflow:visible}
-.sky{background:linear-gradient(0deg,#04387e38,transparent 20%),url(assets/stadium.png) center center/100% 100% no-repeat}
-#match{background:url(assets/stadium.png) center top/100% 74% no-repeat}
+.sky{background:linear-gradient(0deg,#04387e38,transparent 20%),url(./assets/stadium.png) center center/100% 100% no-repeat}
+#match{background:url(./assets/stadium.png) center top/100% 74% no-repeat}
 #match[data-mode="2"]{background-size:100% 50%}
 #match[data-mode="1"]{background-size:auto calc(var(--horizon) * 1.14)}
 @media(min-aspect-ratio:5/4){
@@ -47,7 +47,7 @@ h1{width:min(65vw,81vh);transform:translateY(-.5vh);filter:drop-shadow(0 .65vmin
 @keyframes enter{0%{opacity:0;transform:translateY(5vh)}}
 .poster-inner{isolation:isolate;display:block;position:relative;width:100%;height:100%;overflow:hidden;border-radius:1.62vmin;background:var(--base);text-align:left}
 .art{position:absolute;inset:0;overflow:hidden;z-index:-2}
-.art::before{content:"";position:absolute;inset:0 0 -2%;background:url(assets/players.png) var(--pos) top/301% 100% no-repeat;transition:scale .32s}
+.art::before{content:"";position:absolute;inset:0 0 -2%;background:url(./assets/players.png) var(--pos) top/301% 100% no-repeat;transition:scale .32s}
 .poster-inner::after{content:"";position:absolute;inset:62% 0 0;background:linear-gradient(177deg,transparent 10%,var(--deep) 62%);z-index:-1}
 .poster-inner::before{content:"";position:absolute;inset:79% 0 0;background:radial-gradient(circle,#fff3 .6cqw,transparent .75cqw) 0 0 / 3.2cqw 3.2cqw;mask-image:linear-gradient(-20deg,#000,transparent 65%)}
 .caption{position:absolute;bottom:6%;left:7%;color:white;display:flex;flex-direction:column;gap:3cqw;transform:skewX(-3deg)}
