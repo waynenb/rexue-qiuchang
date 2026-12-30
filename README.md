@@ -16,6 +16,8 @@ python -m http.server 8000 --bind 127.0.0.1
 
 用支持 WebGL 的浏览器打开 [本地球场](http://127.0.0.1:8000/)。游戏使用 ES 模块，请通过 HTTP 访问。
 
+推送到 `main` 后，GitHub Actions 会把静态文件发布到 [GitHub Pages](https://waynenb.github.io/rexue-qiuchang/)。站点使用相对路径，因此在仓库子路径和本地根路径下都可以运行。联机仍依赖 OhMyGame 房间服务；仅打开 Pages 链接可以玩本地模式。
+
 ## 对战模式
 
 - **单人对电脑** — 选择篮球、足球或羽毛球，和电脑进行 1v1 对战。
